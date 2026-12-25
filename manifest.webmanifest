@@ -1,0 +1,20 @@
+{
+  "name": "OMR Optik Form Okuyucu",
+  "short_name": "OMR Okuyucu",
+  "description": "Kamera ile otomatik optik cevap formu okuma ve değerlendirme PWA uygulaması",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
